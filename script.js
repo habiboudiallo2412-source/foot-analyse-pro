@@ -1,5 +1,5 @@
 // Délai de redirection (en secondes)
-let sec = 3;
+let sec = 2;
 
 const timer = document.getElementById("timer");
 
