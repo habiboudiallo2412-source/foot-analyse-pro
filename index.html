@@ -31,34 +31,22 @@
     p {
       font-size: 18px;
       opacity: 0.85;
-    }
-
-    .loader {
-      width: 45px;
-      height: 45px;
-      margin: 30px auto;
-      border: 5px solid #444;
-      border-top-color: #25D366;
-      border-radius: 50%;
-      animation: tourner 1s linear infinite;
-    }
-
-    @keyframes tourner {
-      to {
-        transform: rotate(360deg);
-      }
+      margin-bottom: 30px;
     }
 
     .button {
       display: inline-block;
-      margin-top: 20px;
-      padding: 15px 25px;
+      padding: 16px 30px;
       background: #25D366;
-      color: #fff;
+      color: white;
       text-decoration: none;
       border-radius: 30px;
       font-size: 18px;
       font-weight: bold;
+    }
+
+    .button:active {
+      transform: scale(0.97);
     }
   </style>
 </head>
@@ -66,11 +54,13 @@
 <body>
 
   <div class="container">
+
     <h1>Foot Analyse Pro</h1>
 
-    <p>Ouverture de notre chaîne WhatsApp...</p>
-
-    <div class="loader"></div>
+    <p>
+      Rejoignez notre chaîne WhatsApp pour suivre
+      nos analyses et actualités football.
+    </p>
 
     <a
       class="button"
@@ -78,16 +68,8 @@
     >
       Ouvrir WhatsApp
     </a>
+
   </div>
-
-  <script>
-    const whatsapp =
-      "https://whatsapp.com/channel/0029Vb8A1MTCsU9RGomaLD1H";
-
-    setTimeout(function () {
-      window.location.replace(whatsapp);
-    }, 2000);
-  </script>
 
 </body>
 </html>
