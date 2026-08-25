@@ -1,171 +1,75 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Foot Analyse Pro</title>
+  <title>Foot Analyse Pro</title>
 
-<style>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #0b141a;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
 
-* {
-    box-sizing: border-box;
-}
+    .container {
+      padding: 30px;
+    }
 
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #07130d;
-    color: white;
-}
+    h1 {
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
 
-.container {
-    max-width: 500px;
-    margin: auto;
-    padding: 25px 18px 40px;
-    text-align: center;
-}
+    p {
+      font-size: 18px;
+      opacity: 0.85;
+      margin-bottom: 30px;
+    }
 
-/* LOGO WHATSAPP */
+    .button {
+      display: inline-block;
+      padding: 16px 30px;
+      background: #25D366;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 18px;
+      font-weight: bold;
+    }
 
-.whatsapp-logo {
-    width: 85px;
-    height: 85px;
-    margin: 15px auto;
-    background: #25D366;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 45px;
-    box-shadow: 0 0 30px rgba(37,211,102,.4);
-}
-
-/* TITRE */
-
-h1 {
-    font-size: 30px;
-    margin: 15px 0 8px;
-}
-
-.subtitle {
-    color: #b8c7bf;
-    font-size: 17px;
-    line-height: 1.5;
-    margin-bottom: 25px;
-}
-
-/* IMAGES */
-
-.photos {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    margin: 25px 0;
-}
-
-.photos img {
-    width: 100%;
-    height: 230px;
-    object-fit: cover;
-    object-position: top;
-    border-radius: 15px;
-    border: 1px solid #25382e;
-}
-
-/* TEXTE */
-
-.info {
-    background: #102219;
-    padding: 20px;
-    border-radius: 18px;
-    margin: 20px 0;
-}
-
-.info h2 {
-    margin-top: 0;
-    font-size: 21px;
-}
-
-.info p {
-    color: #c6d2cb;
-    line-height: 1.5;
-}
-
-/* BOUTON */
-
-.button {
-    display: block;
-    width: 100%;
-    background: #25D366;
-    color: #06130b;
-    text-decoration: none;
-    padding: 18px;
-    border-radius: 40px;
-    font-size: 19px;
-    font-weight: bold;
-    margin-top: 25px;
-    box-shadow: 0 8px 25px rgba(37,211,102,.25);
-}
-
-.small {
-    font-size: 13px;
-    color: #819188;
-    margin-top: 15px;
-}
-
-</style>
+    .button:active {
+      transform: scale(0.97);
+    }
+  </style>
 </head>
 
 <body>
 
-<div class="container">
-
-    <div class="whatsapp-logo">
-        ☎
-    </div>
+  <div class="container">
 
     <h1>Foot Analyse Pro</h1>
 
-    <div class="subtitle">
-        Analyses de matchs, statistiques et actualités football.
-        Retrouvez nos contenus directement sur notre chaîne WhatsApp.
-    </div>
-
-    <div class="photos">
-
-        <img
-        src="images/resultats.jpg"
-        alt="Résultats football">
-
-        <img
-        src="images/gain.jpg"
-        alt="Analyse football">
-
-    </div>
-
-    <div class="info">
-
-        <h2>⚽ Rejoignez notre communauté</h2>
-
-        <p>
-        Retrouvez nos analyses et informations football directement
-        sur WhatsApp.
+    <p>
+      Rejoignez notre chaîne WhatsApp pour suivre
+      nos analyses et actualités football.
     </p>
 
-    </div>
-
     <a
-    class="button"
-    href="https://whatsapp.com/channel/0029Vb8A1MTCsU9RGomaLD1H">
-        💬 Ouvrir la chaîne WhatsApp
+      class="button"
+      href="https://whatsapp.com/channel/0029Vb8A1MTCsU9RGomaLD1H"
+    >
+      Ouvrir WhatsApp
     </a>
 
-    <div class="small">
-        Vous serez redirigé vers WhatsApp uniquement après avoir appuyé sur le bouton.
-    </div>
-
-</div>
+  </div>
 
 </body>
 </html>
