@@ -1,54 +1,93 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Foot Analyse Pro</title>
+  <title>Foot Analyse Pro</title>
 
-<link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #0b141a;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
 
+    .container {
+      padding: 30px;
+    }
+
+    h1 {
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 18px;
+      opacity: 0.85;
+    }
+
+    .loader {
+      width: 45px;
+      height: 45px;
+      margin: 30px auto;
+      border: 5px solid #444;
+      border-top-color: #25D366;
+      border-radius: 50%;
+      animation: tourner 1s linear infinite;
+    }
+
+    @keyframes tourner {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 25px;
+      background: #25D366;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+  </style>
 </head>
 
 <body>
 
-<div class="overlay"></div>
+  <div class="container">
+    <h1>Foot Analyse Pro</h1>
 
-<div class="content">
+    <p>Ouverture de notre chaîne WhatsApp...</p>
 
-<h1>⚽ Foot Analyse Pro</h1>
+    <div class="loader"></div>
 
-<p class="subtitle">
-Analyses • Statistiques • Actualités Football
-</p>
+    <a
+      class="button"
+      href="https://whatsapp.com/channel/0029Vb8A1MTCsU9RGomaLD1H"
+    >
+      Ouvrir WhatsApp
+    </a>
+  </div>
 
-<p class="description">
-Chaque jour nous partageons des analyses de matchs,
-des statistiques, les dernières actualités football
-et des informations sur les grandes compétitions.
-</p>
+  <script>
+    const whatsapp =
+      "https://whatsapp.com/channel/0029Vb8A1MTCsU9RGomaLD1H";
 
-<div class="countdown">
-
-<div id="timer">2</div>
-
-<p>Redirection automatique...</p>
-
-</div>
-
-<a
-class="btn"
-href="https://whatsapp.com/channel/0029Vb8A1MTCsU9RGomaLD1H">
-
-<img src="images/whatsapp.svg" class="icon">
-
-Rejoindre la chaîne
-
-</a>
-
-</div>
-
-<script src="script.js"></script>
+    setTimeout(function () {
+      window.location.replace(whatsapp);
+    }, 2000);
+  </script>
 
 </body>
 </html>
